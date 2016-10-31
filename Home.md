@@ -8,7 +8,7 @@ Welcome to the reading wiki!
 
 - [Q: How to fix the "ExecJS::ProgramError"? Also why is PUT/DELETE requests no longer working?](#q-how-to-fix-the-execjsprogramerror-also-why-is-putdelete-requests-no-longer-working)
 - [Q: What is aggregate().pipeline method?](#q-what-is-aggregatepipeline-method)
-- [Q: I have HTTP response code 422 during some tests from web_registration_spec.rb execution. What should I do with it?](#q-i-have-http-response-code-422-during-some-tests-from-webregistrationspecrb-execution-what-should-i-do-with-it)
+- [Q: I have HTTP response code 422 during some tests from web_registration_spec.rb execution. What should I do with it?](#q-i-have-http-response-code-422-during-some-tests-from-web_registration_specrb-execution-what-should-i-do-with-it)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
