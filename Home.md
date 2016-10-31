@@ -3,12 +3,11 @@ Welcome to the reading wiki!
 
 - [[HTTP response 422 during tests from `web_registration_spec.rb` execution|http422]]
 
-== HTTP response 422 during "spec/web_registration_spec.rb -e rq02" execution ==
+== [## HTTP response 422 during "spec/web_registration_spec.rb -e rq02" execution] (http422) ==
 Some students experience getting HTTP response code 422 during tests from `web_registration_spec.rb` execution.
 You can see something like this in your console:
 
->    Failure/Error: expect(page.status_code).to be < 400
-
+>     Failure/Error: expect(page.status_code).to be < 400
 >        expected: < 400
 >             got:   422
 >      # ./spec/web_registration_spec.rb:41:in `block (3 levels) in <top (required)>'
@@ -19,8 +18,8 @@ You can see something like this in your console:
 
 >     Failed examples:
 
->     rspec ./spec/web_registration_spec.rb:35 # Module #3 Web Racer/Race Registration rq02 
->     racer#create_entry route will create a registration in the db
+>     rspec ./spec/web_registration_spec.rb:35 # Module #3 Web Racer/Race Registration 
+>     rq02 racer#create_entry route will create a registration in the db
 
 Adding following to your application controller will fix this error:
 >     # app/controllers/application_controller.rb
