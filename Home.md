@@ -1,7 +1,7 @@
 Welcome to the reading wiki!
 
 
--[[HTTP response 422 during tests from `web_registration_spec.rb` execution]]
+- [[HTTP response 422 during tests from `web_registration_spec.rb` execution]]
 
 == HTTP response 422 during "spec/web_registration_spec.rb -e rq02" execution ==
 Some students experience getting HTTP response code 422 during tests from `web_registration_spec.rb` execution.
