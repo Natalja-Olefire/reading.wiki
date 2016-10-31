@@ -8,7 +8,7 @@ Welcome to the reading wiki!
 
 - [Q: How to fix the "ExecJS::ProgramError"? Also why is PUT/DELETE requests no longer working?](#q-how-to-fix-the-execjsprogramerror-also-why-is-putdelete-requests-no-longer-working)
 - [Q: What is aggregate().pipeline method?](#q-what-is-aggregatepipeline-method)
-- [Q: I have HTTP response code 422 during some tests from `web_registration_spec.rb` execution. What should I do with it?](#q-http-422)
+- [Q: I have HTTP response code 422 during some tests from web_registration_spec.rb execution. What should I do with it?](#q-http-422)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -60,11 +60,11 @@ Feel free to work with the array before passing to aggregate([]) or the array af
 
 [Back To Top](#table-of-contents)
 
-### Q: I have HTTP response code 422 during some tests from `web_registration_spec.rb` execution. What should I do with it?
+### Q: I have HTTP response code 422 during some tests from web_registration_spec.rb execution. What should I do with it?
 
 **A:** Some students experience getting HTTP response code 422 during tests from `web_registration_spec.rb` execution.
 You can see something like this in your console:
-
+```
 >     Failure/Error: expect(page.status_code).to be < 400
 >        expected: < 400
 >             got:   422
@@ -78,9 +78,10 @@ You can see something like this in your console:
 
 >     rspec ./spec/web_registration_spec.rb:35 # Module #3 Web Racer/Race Registration 
 >     rq02 racer#create_entry route will create a registration in the db
-
+```
 Adding following to your application controller will fix this error:
+```
 >     # app/controllers/application_controller.rb
 >     protect_from_forgery with: :null_session
-
+```
 [Back To Top](#table-of-contents)
